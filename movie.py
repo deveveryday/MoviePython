@@ -1,6 +1,6 @@
 
 #drive.mount('/content/drive')
-#google_drive_prefix = "/content/drive/MyDrive/cdai/csv/"
+#google_drive_prefix = "/content/drive/MyDrive"
 
 class Movie:
   def __init__(self, title):
